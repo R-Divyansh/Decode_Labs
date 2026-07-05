@@ -1,0 +1,13 @@
+job_role,required_skills
+Data Scientist,"Python, SQL, Machine Learning, Data Analysis, Statistics, Pandas"
+DevOps Engineer,"AWS, Docker, Kubernetes, CI/CD, Linux, Automation"
+Backend Developer,"Java, Python, SQL, APIs, Spring Boot, Databases"
+Cloud Architect,"AWS, Azure, Cloud Computing, Networking, Security, Automation"
+System Administrator,"Linux, Networking, Bash, Windows Server, Automation, Security"
+Frontend Developer,"JavaScript, React, HTML, CSS, UI Design, TypeScript"
+Machine Learning Engineer,"Python, TensorFlow, Machine Learning, Deep Learning, Statistics, MLOps"
+Data Analyst,"SQL, Excel, Data Analysis, Power BI, Statistics, Python"
+Full Stack Developer,"JavaScript, React, Node.js, SQL, APIs, HTML"
+Cybersecurity Analyst,"Security, Networking, Linux, Python, Risk Assessment, Firewalls"
+Database Administrator,"SQL, Databases, Backup Recovery, Performance Tuning, Security, Linux"
+Mobile App Developer,"Java, Kotlin, Swift, Mobile UI, APIs, Android"
